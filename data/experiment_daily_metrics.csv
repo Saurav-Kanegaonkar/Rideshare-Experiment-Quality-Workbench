@@ -1,0 +1,9 @@
+city,variant,requests,completed_rides,completion_rate_pct,cancellation_rate_pct,driver_utilization_index
+San Francisco,control,450,411,91.33,0,1.02
+San Francisco,treatment,0,0,NaN,NaN,1.03
+Oakland,control,0,0,NaN,NaN,0.97
+Oakland,treatment,450,393,87.33,12.67,0.98
+San Jose,control,450,392,87.11,12.89,1
+San Jose,treatment,0,0,NaN,NaN,1.01
+Berkeley,control,0,0,NaN,NaN,0.95
+Berkeley,treatment,450,409,90.89,9.11,0.96
